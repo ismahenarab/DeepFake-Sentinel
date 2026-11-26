@@ -1,0 +1,17 @@
+model:
+  architecture: resnet50
+  pretrained: true
+  num_classes: 2
+  image_size: 224
+
+training:
+  batch_size: 32
+  head_epochs: 3
+  finetune_epochs: 3
+  optimizer: AdamW
+  loss: CrossEntropyLoss
+  weight_decay: 0.01
+
+  head_learning_rate: 0.001
+  layer4_learning_rate: 0.0001
+  fc_learning_rate: 0.0005
