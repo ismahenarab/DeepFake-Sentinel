@@ -11,3 +11,12 @@
       - models/deepfake_sentinel_final.pth
     metrics:
       - models/metrics.json
+
+  evaluate:
+    cmd: python evaluate.py models/deepfake_sentinel_final.pth
+    deps:
+      - evaluate.py
+      - models/deepfake_sentinel_final.pth
+      - data/deepfake_face_crops/test
+    outs:
+      - models/test_metrics.json
