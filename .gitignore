@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.db
+mlruns/
+mlartifacts_server/
+mlartifacts/
+.streamlit/secrets.toml

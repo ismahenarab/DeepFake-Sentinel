@@ -1,0 +1,6 @@
+outs:
+- md5: 279e3a3f9a872f8b22eeb5864efdf217.dir
+  size: 318486643
+  nfiles: 24749
+  hash: md5
+  path: deepfake_face_crops

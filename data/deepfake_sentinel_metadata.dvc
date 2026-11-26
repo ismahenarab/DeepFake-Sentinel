@@ -1,0 +1,6 @@
+outs:
+- md5: fb3ccabf0cd7e9dacf53cefe2d3c2db2.dir
+  size: 12103591
+  nfiles: 2
+  hash: md5
+  path: deepfake_sentinel_metadata
