@@ -6,3 +6,5 @@ mlruns/
 mlartifacts_server/
 mlartifacts/
 .streamlit/secrets.toml
+
+.venv-dvc/

@@ -1,4 +1,3 @@
-
 import subprocess
 from pathlib import Path
 
@@ -10,18 +9,21 @@ ROOT = Path(__file__).resolve().parent
 
 @task(name="Run DVC Pipeline")
 def run_dvc_pipeline():
-    """Exécute le pipeline DVC : train puis evaluate."""
+    """Execute le pipeline DVC : train puis evaluate."""
 
-    print("Démarrage du pipeline DVC...")
+    print("Demarrage du pipeline DVC...")
 
     result = subprocess.run(
-        ["dvc", "repro"],
+        [
+            str(ROOT / ".venv-dvc" / "Scripts" / "dvc.exe"),
+            "repro"
+        ],
         cwd=ROOT,
         check=True,
         capture_output=False
     )
 
-    print("Pipeline DVC terminé avec succès.")
+    print("Pipeline DVC termine avec succes.")
     return result.returncode
 
 
