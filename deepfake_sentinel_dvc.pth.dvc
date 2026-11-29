@@ -1,0 +1,5 @@
+outs:
+- md5: 42d503ab05d4dd133697cdcc2b36b874
+  size: 94371999
+  hash: md5
+  path: deepfake_sentinel_dvc.pth

@@ -1,0 +1,5 @@
+outs:
+- md5: d01090c91d2b9e05f4443bbcfbdbe00d
+  size: 606
+  hash: md5
+  path: test_metrics_dvc.json

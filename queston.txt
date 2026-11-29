@@ -1,0 +1,59 @@
+Voici une sélection de questions à poser à ton Gemini Chatbot intégré à DeepFake Sentinel. Je te propose des questions courtes pour obtenir des réponses rapides avec gemini-3.5-flash-lite.
+1. Questions générales sur le DeepFake
+1. Qu'est-ce qu'un DeepFake ?
+2. Comment reconnaître une vidéo DeepFake ?
+3. Pourquoi les DeepFakes sont-ils dangereux ?
+4. Quelle est la différence entre un DeepFake et une vidéo réelle ?
+5. Comment fonctionne la détection automatique des DeepFakes ?
+2. Questions sur le Deep Learning
+1. Qu'est-ce que le Deep Learning ?
+2. Explique-moi le fonctionnement de ResNet50.
+3. Pourquoi utiliser ResNet50 dans notre projet ?
+4. Qu'est-ce que le Transfer Learning ?
+5. Pourquoi utiliser CNN pour détecter les DeepFakes ?
+3. Questions sur les résultats de détection
+1. Que signifie Fake Probability ?
+2. Comment interpréter un score Fake de 85 % ?
+3. Pourquoi le modèle peut-il se tromper ?
+4. Quel est le rôle du seuil de décision ?
+5. Quelle est la différence entre REAL et FAKE ?
+6. Comment améliorer la précision de notre modèle ?
+4. Questions sur l'architecture de DeepFake Sentinel
+1. Présente-moi l'architecture de notre projet.
+2. Quel est le rôle de FastAPI ?
+3. Pourquoi utiliser Streamlit ?
+4. Quel est le rôle de Docker ?
+5. Comment MLflow gère-t-il notre modèle ?
+6. Comment fonctionne notre système d'authentification ?
+5. Questions sur le MLOps
+1. Qu'est-ce que le MLOps ?
+2. Pourquoi utiliser MLflow ?
+3. Qu'est-ce que le Model Registry ?
+4. Comment surveiller un modèle en production ?
+5. Qu'est-ce que le Data Drift ?
+6. Pourquoi faut-il réentraîner un modèle ?
+6. Questions sur Gemini Chatbot
+1. Quel est ton rôle dans DeepFake Sentinel ?
+2. Comment aides-tu l'utilisateur à comprendre une prédiction ?
+3. Est-ce que tu analyses directement les vidéos ?
+4. Comment utilises-tu le contexte d'un cas ?
+5. Quelle est la différence entre ton rôle et celui de ResNet50 ?
+Mes 5 questions préférées pour la démonstration
+1. Explique-moi comment ResNet50 détecte une vidéo DeepFake.
+
+
+2. Pourquoi avons-nous choisi ResNet50 pour notre projet ?
+
+ 
+3. Que signifie une Fake Probability de 85 % ?
+
+
+4. Explique-moi le rôle de MLflow dans DeepFake Sentinel.
+
+
+5. Quelles sont les limites actuelles de notre système ?
+
+ 
+
+
+

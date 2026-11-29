@@ -8,3 +8,16 @@ mlartifacts/
 .streamlit/secrets.toml
 
 .venv-dvc/
+/deepfake_sentinel_dvc.pth
+/test_metrics_dvc.json
+
+/models/deepfake_sentinel_final.pth
+/models/test_metrics.json
+
+# Large datasets and local archives
+*.zip
+*.mp4
+
+# Local model weights
+*.pth
+

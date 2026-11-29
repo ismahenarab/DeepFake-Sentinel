@@ -1,0 +1,11 @@
+category,video_id,filename,label
+original,000,original_000.mp4,REAL
+original,001,original_001.mp4,REAL
+Deepfakes,000,Deepfakes_000_003.mp4,FAKE
+Deepfakes,001,Deepfakes_001_870.mp4,FAKE
+Face2Face,000,Face2Face_000_003.mp4,FAKE
+Face2Face,001,Face2Face_001_870.mp4,FAKE
+FaceSwap,000,FaceSwap_000_003.mp4,FAKE
+FaceSwap,001,FaceSwap_001_870.mp4,FAKE
+NeuralTextures,000,NeuralTextures_000_003.mp4,FAKE
+NeuralTextures,001,NeuralTextures_001_870.mp4,FAKE

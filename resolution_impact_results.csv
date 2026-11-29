@@ -1,0 +1,3 @@
+video,prediction,fake_probability,real_probability,resolution
+original_001.mp4,REAL,8.26,91.74,1280x720
+original_001_low_resolution.mp4,REAL,25.12,74.88,640x480

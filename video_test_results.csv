@@ -1,0 +1,11 @@
+video,true_label,prediction,fake_probability,correct
+original_000.mp4,REAL,FAKE,98.91,False
+original_001.mp4,REAL,REAL,8.26,True
+Deepfakes_000_003.mp4,FAKE,FAKE,93.2,True
+Deepfakes_001_870.mp4,FAKE,FAKE,100.0,True
+Face2Face_000_003.mp4,FAKE,FAKE,99.97,True
+Face2Face_001_870.mp4,FAKE,FAKE,99.78,True
+FaceSwap_000_003.mp4,FAKE,FAKE,99.46,True
+FaceSwap_001_870.mp4,FAKE,FAKE,99.93,True
+NeuralTextures_000_003.mp4,FAKE,FAKE,99.98,True
+NeuralTextures_001_870.mp4,FAKE,FAKE,99.02,True

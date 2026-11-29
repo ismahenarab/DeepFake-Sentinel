@@ -1,0 +1,6 @@
+category,total_videos,correct_predictions,accuracy_percent
+deepfakes,2,2,100.0
+face2face,2,2,100.0
+faceswap,2,2,100.0
+neuraltextures,2,2,100.0
+original,2,1,50.0
