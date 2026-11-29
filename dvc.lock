@@ -1,0 +1,61 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python train.py
+    deps:
+    - path: data/deepfake_face_crops
+      hash: md5
+      md5: 279e3a3f9a872f8b22eeb5864efdf217.dir
+      size: 318486643
+      nfiles: 24749
+    - path: train.py
+      hash: md5
+      md5: 4b966226ccc10c53e27d602d75e186c7
+      size: 9240
+    params:
+      params.yaml:
+        model:
+          architecture: resnet50
+          pretrained: true
+          num_classes: 2
+          image_size: 224
+        training:
+          batch_size: 32
+          head_epochs: 3
+          finetune_epochs: 3
+          optimizer: AdamW
+          loss: CrossEntropyLoss
+          weight_decay: 0.01
+          head_learning_rate: 0.001
+          layer4_learning_rate: 0.0001
+          fc_learning_rate: 0.0005
+    outs:
+    - path: models/deepfake_sentinel_final.pth
+      hash: md5
+      md5: 42d503ab05d4dd133697cdcc2b36b874
+      size: 94371999
+    - path: models/metrics.json
+      hash: md5
+      md5: b9f62193ec2bd27317f1472686128208
+      size: 90
+  evaluate:
+    cmd: python evaluate.py models/deepfake_sentinel_final.pth
+    deps:
+    - path: data/deepfake_face_crops/test
+      hash: md5
+      md5: 6cecd532850b8bf44d5a9515ad80b878.dir
+      size: 48267059
+      nfiles: 3701
+    - path: evaluate.py
+      hash: md5
+      md5: 264fe7055f4e3dd6b6605ccca71ba350
+      size: 5705
+    - path: models/deepfake_sentinel_final.pth
+      hash: md5
+      md5: 42d503ab05d4dd133697cdcc2b36b874
+      size: 94371999
+    outs:
+    - path: models/test_metrics.json
+      hash: md5
+      md5: d01090c91d2b9e05f4443bbcfbdbe00d
+      size: 606
