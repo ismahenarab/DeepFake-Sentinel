@@ -21,3 +21,5 @@ mlartifacts/
 # Local model weights
 *.pth
 
+
+!deepfake_sentinel_final.pth
